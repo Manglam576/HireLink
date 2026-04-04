@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+}
+
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.75);
+    z-index: -1;
+}
+
+/* navbar */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+}
+
+.nav h2 {
+    color: #22c55e;
+}
+
+.nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* hero */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero p {
+    color: #ccc;
+}
+
+/* buttons */
+button {
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+    background: #22c55e;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #16a34a;
+}
+
+/* form */
+.container {
+    width: 400px;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 12px;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: none;
+}
+
+/* job cards */
+.jobs {
+    width: 80%;
+    margin: 50px auto;
+}
+
+.card {
+    background: rgba(30,41,59,0.9);
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.tag {
+    background: #334155;
+    padding: 5px 10px;
+    border-radius: 8px;
+    margin-right: 5px;
+}
+
+/* footer */
+.footer {
+    background: rgba(0,0,0,0.9);
+    padding: 40px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer h2 {
+    color: #22c55e;
+}
+form {
+    margin-bottom: 20px;
+}
+
+form input {
+    margin-bottom: 10px;
+}
+
+form button {
+    width: 100%;
+}
+.progress {
+    width: 200px;
+    height: 10px;
+    background: #ddd;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.progress div {
+    height: 100%;
+    background: black;
+    border-radius: 10px;
+}
+.popup {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid black;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 25px; 
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+
+.action-buttons button {
+    min-width: 150px;
+}
+.card {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+.transparent-card {
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.12);
+}
+.small-card {
+    min-width: 260px;
+    max-width: 300px;
+    padding: 20px;
+}
+.top-card {
+    border: 2px solid #22c55e;
+    box-shadow: 0 0 20px rgba(34,197,94,0.5);
+}
+.badge {
+    background: #22c55e;
+    color: black;
+    padding: 4px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+    position: absolute;
+    top: -10px;
+    right: 10px;
+}
+button {
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
